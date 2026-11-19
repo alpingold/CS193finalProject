@@ -5,4 +5,4 @@ Goal: A webapp for tracking concerts/events from creators of your choosing so th
 ### Future Plans
 -API for adding new creators to the creator list<br>-Sending notifications through OS<br>-Integration with calendars
 ### Tech stack
-Backend: TypeScript with Node + Express<br>Frontend: html+css (optionally React)
+Backend: JavaScript with Node + Express<br>Frontend: html+css (optionally React)
