@@ -1,0 +1,77 @@
+{
+  "_embedded": {
+    "events": [
+      {
+        "name": "The Nova Lines - Afterglow Tour",
+        "type": "event",
+        "id": "FAKE0001",
+        "url": "https://www.ticketmaster.com/event/FAKE0001",
+        "dates": {
+          "start": { "localDate": "2027-03-14", "localTime": "19:30:00", "dateTime": "2027-03-15T00:30:00Z" },
+          "status": { "code": "onsale" }
+        },
+        "_embedded": {
+          "venues": [
+            {
+              "name": "Old National Centre",
+              "id": "FAKEVEN01",
+              "postalCode": "46204",
+              "city": { "name": "Indianapolis" },
+              "state": { "name": "Indiana", "stateCode": "IN" },
+              "country": { "name": "United States Of America", "countryCode": "US" }
+            }
+          ],
+          "attractions": [ { "name": "The Nova Lines", "id": "FAKEATT01" } ]
+        }
+      },
+      {
+        "name": "The Nova Lines - Afterglow Tour",
+        "type": "event",
+        "id": "FAKE0002",
+        "url": "https://www.ticketmaster.com/event/FAKE0002",
+        "dates": {
+          "start": { "localDate": "2027-03-16", "localTime": "20:00:00", "dateTime": "2027-03-17T01:00:00Z" },
+          "status": { "code": "onsale" }
+        },
+        "_embedded": {
+          "venues": [
+            {
+              "name": "The Riviera Theatre",
+              "id": "FAKEVEN02",
+              "postalCode": "60640",
+              "city": { "name": "Chicago" },
+              "state": { "name": "Illinois", "stateCode": "IL" },
+              "country": { "name": "United States Of America", "countryCode": "US" }
+            }
+          ],
+          "attractions": [ { "name": "The Nova Lines", "id": "FAKEATT01" } ]
+        }
+      },
+      {
+        "name": "The Nova Lines - Afterglow Tour",
+        "type": "event",
+        "id": "FAKE0003",
+        "url": "https://www.ticketmaster.com/event/FAKE0003",
+        "dates": {
+          "start": { "localDate": "2027-04-02", "localTime": "20:00:00", "dateTime": "2027-04-03T03:00:00Z" },
+          "status": { "code": "onsale" }
+        },
+        "_embedded": {
+          "venues": [
+            {
+              "name": "The Fillmore",
+              "id": "FAKEVEN03",
+              "postalCode": "94115",
+              "city": { "name": "San Francisco" },
+              "state": { "name": "California", "stateCode": "CA" },
+              "country": { "name": "United States Of America", "countryCode": "US" }
+            }
+          ],
+          "attractions": [ { "name": "The Nova Lines", "id": "FAKEATT01" } ]
+        }
+      }
+    ]
+  },
+  "_links": { "self": { "href": "/discovery/v2/events.json?keyword=The%20Nova%20Lines&page=0&size=20" } },
+  "page": { "size": 20, "totalElements": 3, "totalPages": 1, "number": 0 }
+}

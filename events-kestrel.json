@@ -1,0 +1,77 @@
+{
+  "_embedded": {
+    "events": [
+      {
+        "name": "Kestrel",
+        "type": "event",
+        "id": "FAKE0101",
+        "url": "https://www.ticketmaster.com/event/FAKE0101",
+        "dates": {
+          "start": { "localDate": "2027-05-08", "localTime": "19:00:00", "dateTime": "2027-05-08T23:00:00Z" },
+          "status": { "code": "onsale" }
+        },
+        "_embedded": {
+          "venues": [
+            {
+              "name": "Elliott Hall of Music",
+              "id": "FAKEVEN04",
+              "postalCode": "47907",
+              "city": { "name": "West Lafayette" },
+              "state": { "name": "Indiana", "stateCode": "IN" },
+              "country": { "name": "United States Of America", "countryCode": "US" }
+            }
+          ],
+          "attractions": [ { "name": "Kestrel", "id": "FAKEATT02" } ]
+        }
+      },
+      {
+        "name": "Kestrel Fields: A Tribute to Kestrel",
+        "type": "event",
+        "id": "FAKE0102",
+        "url": "https://www.ticketmaster.com/event/FAKE0102",
+        "dates": {
+          "start": { "localDate": "2027-02-20", "localTime": "21:00:00", "dateTime": "2027-02-21T03:00:00Z" },
+          "status": { "code": "onsale" }
+        },
+        "_embedded": {
+          "venues": [
+            {
+              "name": "The Vogue",
+              "id": "FAKEVEN05",
+              "postalCode": "46220",
+              "city": { "name": "Indianapolis" },
+              "state": { "name": "Indiana", "stateCode": "IN" },
+              "country": { "name": "United States Of America", "countryCode": "US" }
+            }
+          ],
+          "attractions": [ { "name": "Kestrel Fields", "id": "FAKEATT03" } ]
+        }
+      },
+      {
+        "name": "Kestrel",
+        "type": "event",
+        "id": "FAKE0103",
+        "url": "https://www.ticketmaster.com/event/FAKE0103",
+        "dates": {
+          "start": { "localDate": "2027-05-12", "localTime": "20:00:00", "dateTime": "2027-05-13T00:00:00Z" },
+          "status": { "code": "cancelled" }
+        },
+        "_embedded": {
+          "venues": [
+            {
+              "name": "Bogart's",
+              "id": "FAKEVEN06",
+              "postalCode": "45219",
+              "city": { "name": "Cincinnati" },
+              "state": { "name": "Ohio", "stateCode": "OH" },
+              "country": { "name": "United States Of America", "countryCode": "US" }
+            }
+          ],
+          "attractions": [ { "name": "Kestrel", "id": "FAKEATT02" } ]
+        }
+      }
+    ]
+  },
+  "_links": { "self": { "href": "/discovery/v2/events.json?keyword=Kestrel&page=0&size=20" } },
+  "page": { "size": 20, "totalElements": 3, "totalPages": 1, "number": 0 }
+}

@@ -6,3 +6,6 @@ Goal: A webapp for tracking concerts/events from creators of your choosing so th
 -API for adding new creators to the creator list<br>-Sending notifications through OS<br>-Integration with calendars
 ### Tech stack
 Backend: JavaScript with Node + Express<br>Frontend: html+css (optionally React)
+
+### Known Limitations
+There is a real false positive concern with name search but it uses only one call while searching attractions by name and then
