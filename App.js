@@ -8,6 +8,14 @@ async function loadJson(filePath) {
         console.error("Failed to read/parse JSON ", error);
     }
 }
-const data = await loadJson("./events-novalines.json");
-console.log(data);
-console.log(data._embedded.events.name);
+const data = await loadJson("./events-no-results.json");
+if (!data._embedded?.events) {
+    console.log("No results");
+} else {
+    for (const event of data._embedded.events) {
+        console.log(event.name);
+        console.log(event.dates.start.localDate);
+        console.log(event._embedded.venues[0].city.name);
+        console.log(event._embedded.venues[0].state.name);
+    }
+}
